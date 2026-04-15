@@ -1,0 +1,71 @@
+# ----------------------
+# Python
+# ----------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# ----------------------
+# Environment / Secrets
+# ----------------------
+.env
+.env.*
+*.key
+*.pem
+*.json
+
+# GCP service account keys (IMPORTANT)
+*service-account*.json
+
+# ----------------------
+# Logs
+# ----------------------
+*.log
+
+# ----------------------
+# OS files
+# ----------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------
+# IDE / Editor
+# ----------------------
+.vscode/
+.idea/
+
+# ----------------------
+# Terraform (VERY IMPORTANT)
+# ----------------------
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Terraform lock file (optional: usually keep this)
+# .terraform.lock.hcl
+
+# ----------------------
+# Docker
+# ----------------------
+*.tar
+
+# ----------------------
+# Misc
+# ----------------------
+coverage/
+htmlcov/
+.pytest_cache/
